@@ -8,10 +8,12 @@ name: Generate
 # touch it anyway.
 on:
   push:
-    branches-ignore: [main]
+    branches-ignore: [main, merge-train]
   workflow_dispatch: {}
 
 permissions:
+  actions: write
+  pull-requests: write
   contents: write
 
 concurrency:
